@@ -1,11 +1,15 @@
 
-const CACHE_NAME = "desafio-cores-v1";
+const CACHE_NAME = "game-lobby-v2";
 
 const ARQUIVOS = [
   "./",
   "./index.html",
   "./style.css",
   "./jogo.js",
+  "./cores.html",
+  "./topicos.html",
+  "./topicos.js",
+  "./lobby.css",
   "./manifest.json",
   "./icone-192.png",
   "./icone-512.png"

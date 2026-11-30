@@ -1,8 +1,7 @@
-
 {
-  "name": "Desafio das Cores",
-  "short_name": "Cores",
-  "description": "Jogo de adivinhação de cores para amigos.",
+  "name": "Game Lobby",
+  "short_name": "Game Lobby",
+  "description": "Jogos locais entre amigos.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
