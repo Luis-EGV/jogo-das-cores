@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "game-lobby-v2";
+const CACHE_NAME = "game-lobby-v3";
 
 const ARQUIVOS = [
   "./",
